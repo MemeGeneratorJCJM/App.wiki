@@ -1,4 +1,4 @@
-# BACKLOG GENERAL
+
 
 ***
 ## Idea principal 💡
