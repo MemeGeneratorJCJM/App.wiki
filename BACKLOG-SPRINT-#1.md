@@ -6,10 +6,9 @@
 ***
 ## Specs
 * Creación del GitHub + Backlogs (2h) ✔️
-* Planteación/Creación BD. (6h) 
-* Creación base API. (2h) ✔️
-* Creación login/register API. (6h) 
-* Creación Heroku + testeo. (2h) ✔️
-* Pusheo API Heroku. (1h) ✔️
-* Creación base APP. (2h) ✔️
-* Estilizar APP según criterios (3h) 
+* Planteación/Creación BD. (6h) ✔️
+* Creación base API. (4h) ✔️
+* Creación Heroku + testeo. (4h) ✔️
+* Pusheo API Heroku. (2h) ✔️
+* Creación base APP. (3h) ✔️
+* Estilizar APP según criterios (3h) ❌1h
