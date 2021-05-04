@@ -14,4 +14,4 @@
 * Estilizar APP según criterios. (1h) 
 * Crear Tabs Principales APP. (8h)
 * Planetación/Busqueda info edicion imagenes cordova. (8h)
- ✔️ ❌
+* ✔️ ❌
