@@ -5,7 +5,7 @@
 
 ***
 ## Specs
-* Planificación Sprint (1h) 
+* Planificación Sprint (1h)  ✔️
 * Busqueda información guardar img DB e implementación. (4h)
 * Hashear contraseñas (4h)
 * Implementar plugin editor imagenes (8h)
