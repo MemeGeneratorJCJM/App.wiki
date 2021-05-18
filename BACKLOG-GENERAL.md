@@ -17,10 +17,12 @@ Esta aplicación tendrá la esquematica que siguen las aplicaciones de generar c
 * [NodeJS](https://nodejs.org/es/) - Entorno de ejecución de JavaScript
 * [Cordova](https://cordova.apache.org/) - Framework de desarrollo para la aplicación
 * [MySQL](https://www.mysql.com/) - Gestor de la BD relacional
+* [PostgreSQL](https://www.postgresql.org/) - Gestor de la BD relacional
 * [Heroku](https://www.heroku.com/) - PaaS que gestiona la API
 ### ¿Porqué estas tecnologias?
 * NodeJS y Cordova son los entornos para desarrollar una aplicación multiplataforma que mejor se adecuan a nuestras necesidades, ademas de ofrecernos muchas funcionalidades y personalización.
 * MySQL nos facilita mucho la gestión de la persistencia de datos ya que no buscamos una estructura de datos muy compleja
+* Cambiamos de MySQL a PostgreSQL ya que no podiamos crear una base de datos accesible desde fuera del propio dispositivo (localhost) ya que la mayoria de servicios eran de pago y heroku nos facilitaba una herramienta para gestionar PostgreSQL
 * Heroku nos permite no tener que pensar en como será la infraestructura que la componga ya que ella misma se encarga por software de gestionarla, lo cual nos permite obtener mas tiempo para la creación de codigo.
 
 
