@@ -25,4 +25,18 @@ Esta aplicación tendrá la esquematica que siguen las aplicaciones de generar c
 * Cambiamos de MySQL a PostgreSQL ya que no podiamos crear una base de datos accesible desde fuera del propio dispositivo (localhost) ya que la mayoria de servicios eran de pago y heroku nos facilitaba una herramienta para gestionar PostgreSQL
 * Heroku nos permite no tener que pensar en como será la infraestructura que la componga ya que ella misma se encarga por software de gestionarla, lo cual nos permite obtener mas tiempo para la creación de codigo.
 
+## Estructura Base de Datos
+![Estructura de Base de Datos](https://res.cloudinary.com/memegenerator/image/upload/v1621436108/Things%20to%20proyect/Diagram_yt5dl3.png)
+
+## Mockup
+### Login
+![Login](https://res.cloudinary.com/memegenerator/image/upload/v1621436116/Things%20to%20proyect/X_-_1_elcfx1.png)
+### Register
+![Register](https://res.cloudinary.com/memegenerator/image/upload/v1621436116/Things%20to%20proyect/X_-_2_ks9bwf.png)
+### Editor de Imagenes
+![Editor](https://res.cloudinary.com/memegenerator/image/upload/v1621436116/Things%20to%20proyect/X_-_3_yufpkj.png)
+### Buscador por nombre de meme
+![Buscador](https://res.cloudinary.com/memegenerator/image/upload/v1621436116/Things%20to%20proyect/X_-_4_zq6v5g.png)
+### Buscador de memes por nombre de usuario
+![Buscador](https://res.cloudinary.com/memegenerator/image/upload/v1621436116/Things%20to%20proyect/X_-_5_fkhj3b.png)
 
