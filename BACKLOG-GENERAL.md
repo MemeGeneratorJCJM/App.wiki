@@ -24,7 +24,16 @@ Esta aplicación tendrá la esquematica que siguen las aplicaciones de generar c
 * MySQL nos facilita mucho la gestión de la persistencia de datos ya que no buscamos una estructura de datos muy compleja
 * Cambiamos de MySQL a PostgreSQL ya que no podiamos crear una base de datos accesible desde fuera del propio dispositivo (localhost) ya que la mayoria de servicios eran de pago y heroku nos facilitaba una herramienta para gestionar PostgreSQL
 * Heroku nos permite no tener que pensar en como será la infraestructura que la componga ya que ella misma se encarga por software de gestionarla, lo cual nos permite obtener mas tiempo para la creación de codigo.
-
+## Problemas API
+```
+- Al implementar el plugin de editar imagenes no hemos conseguido ejecutarlo desde una ruta relativa.
+- Al mostrar los links de las imagenes no se ven en la propia APP ya que son un link a una imagen y se tiene que implementar de una manera distinta.
+```
+## Desarrollo a futuro
+```
+- Terminar la implementación del plugin para el editor de imagenes.
+- Mejorar visualmente el tab de editar imagenes.
+```
 ## Estructura Base de Datos
 ![Estructura de Base de Datos](https://res.cloudinary.com/memegenerator/image/upload/v1621436108/Things%20to%20proyect/Diagram_yt5dl3.png)
 
