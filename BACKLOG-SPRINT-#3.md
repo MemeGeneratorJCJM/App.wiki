@@ -14,6 +14,6 @@
 * Implementar Register en la APP (4h) ✔️
 * Crear endpoint busqueda usuario (4h) ✔️
 * Crear endpoint busqueda nombre meme/ categoria (4h) ✔️
-* Implementar busqueda usuario (6h)
-* Implementar busqueda nombre meme/categoria (6h)
-* Preparar Presentacion (6h)
+* Implementar busqueda usuario (6h) ✔️
+* Implementar busqueda nombre meme/categoria (6h) ✔️
+* Preparar Presentacion (6h) ✔️
